@@ -7,7 +7,7 @@ I'm a Computer Engineering student at PCCoE, Pune, with a strong foundation <br>
 
 ## 🧩 LeetCode Stats
 <p align="center">
-  <img src="https://leetcode-stats-eddiedeng.vercel.app/api?username=Rutuja_1301&theme=dark&hide_border=true&radius=10" alt="LeetCode Stats"/>
+  <img src="https://leetcard.jacoblin.cool/Rutuja_1301?theme=dark&font=Nunito&ext=heatmap" />
 </p>
 
 # 💻 Tech Stack:
